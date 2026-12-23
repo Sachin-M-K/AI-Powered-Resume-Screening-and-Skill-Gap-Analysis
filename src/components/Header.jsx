@@ -5,7 +5,7 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link to="/" className="brand">
-          <span className="logo-mark">RA</span>
+          <span className="logo-mark">RA</span> 
           Resume Analyser
         </Link>
 
