@@ -10,7 +10,7 @@ export default function Header() {
         </Link>
 
         <nav className="nav">
-          <span className="nav-note">Free AI resume check</span> 
+          <span className="nav-note">Free AI resume check</span>
           <Link to="/" className="nav-cta">Analyse a resume</Link>
         </nav>
       </div>
