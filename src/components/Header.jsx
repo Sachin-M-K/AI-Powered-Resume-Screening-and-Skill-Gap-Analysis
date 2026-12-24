@@ -14,6 +14,6 @@ export default function Header() {
           <Link to="/" className="nav-cta">Analyse a resume</Link>
         </nav>
       </div>
-    </header>   
+    </header>  
   );
 }
