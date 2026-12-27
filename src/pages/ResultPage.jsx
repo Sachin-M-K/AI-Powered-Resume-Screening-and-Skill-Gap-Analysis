@@ -4,7 +4,7 @@ function ScoreRing({ score }) {
   const value = Math.max(0, Math.min(100, Number(score) || 0));
   const radius = 54;
   const circumference = 2 * Math.PI * radius;
-  const tone = value >= 75 ? "good" : value >= 50 ? "okay" : "poor";  
+  const tone = value >= 75 ? "good" : value >= 50 ? "okay" : "poor";    
 
   return (
     <div className={`ring ${tone}`}>
