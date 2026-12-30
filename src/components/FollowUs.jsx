@@ -11,7 +11,7 @@ const SOCIALS = [
 // flips to true the first time the element scrolls into view
 function useReveal() {
   const ref = useRef(null);
-  const [shown, setShown] = useState(false);  
+  const [shown, setShown] = useState(false); 
 
   useEffect(() => {
     const el = ref.current;
