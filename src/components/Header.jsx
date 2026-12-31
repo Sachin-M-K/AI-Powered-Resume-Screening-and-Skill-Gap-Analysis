@@ -6,7 +6,7 @@ export default function Header() {
       <div className="header-inner">
         <Link to="/" className="brand">
           <span className="logo-mark">RA</span>
-          Resume Analyser
+          Resume Analyser      
         </Link>
 
         <nav className="nav">
