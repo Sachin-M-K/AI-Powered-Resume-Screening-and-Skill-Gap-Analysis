@@ -7,7 +7,7 @@ const STATUS_LINES = [
   "Checking structure and wording",
   "Looking for missing keywords",
   "Writing suggestions",
-];     
+];    
 
 export default function UploadPage({ onResult }) {
   const navigate = useNavigate();
